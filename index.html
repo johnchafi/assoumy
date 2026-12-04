@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Queen Assoumy — Handbags & Dresses</title>
+  <meta name="description" content="Queen Assoumy: handbags and dresses for women who carry themselves like royalty.">
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announce">Free delivery on orders over RWF 150 · New arrivals every Friday</div>
+
+  <header class="nav">
+    <button class="icon-btn menu-btn" aria-label="Open menu" data-menu>☰</button>
+    <a href="#" class="logo" aria-label="Queen Assoumy home">
+      <span class="logo-mark" data-logo></span>
+    </a>
+    <nav class="links" data-links>
+      <a href="#shop" data-jump="bags">Handbags</a>
+      <a href="#shop" data-jump="dresses">Dresses</a>
+      <a href="#collection">The Royal Edit</a>
+      <a href="#story">Our Story</a>
+    </nav>
+    <button class="icon-btn cart-btn" aria-label="Open bag" data-open-cart>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="count" data-count>0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">New season · Crowned collection</p>
+        <h1>Carry yourself<br><em>like royalty.</em></h1>
+        <p class="lede">Statement handbags and dresses chosen for women who walk into a room and own it. Elegant for the gala, easy for every day.</p>
+        <div class="cta">
+          <a href="#shop" class="btn gold" data-jump="bags">Shop handbags</a>
+          <a href="#shop" class="btn ghost" data-jump="dresses">Shop dresses</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="arch"></div>
+        <div class="hero-dress" data-art="dress:gown:#7A1E48"></div>
+        <div class="hero-bag" data-art="bag:clutch:#C9A24B"></div>
+        <span class="sparkle s1">✦</span><span class="sparkle s2">✦</span><span class="sparkle s3">✧</span>
+      </div>
+    </section>
+
+    <section class="perks">
+      <div><strong>Hand-picked</strong><span>Every piece chosen by Assoumy</span></div>
+      <div><strong>Easy returns</strong><span>14 days, no questions</span></div>
+      <div><strong>Secure checkout</strong><span>Pay your way</span></div>
+      <div><strong>Gift-ready</strong><span>Wrapped like a crown jewel</span></div>
+    </section>
+
+    <section class="categories">
+      <a href="#shop" class="cat cat-bags" data-jump="bags">
+        <div class="cat-art" data-art="bag:tote:#3B0D2C"></div>
+        <div><p class="eyebrow">Collection</p><h2>Handbags</h2><span class="link">Explore →</span></div>
+      </a>
+      <a href="#shop" class="cat cat-dresses" data-jump="dresses">
+        <div class="cat-art" data-art="dress:wrap:#B23A6B"></div>
+        <div><p class="eyebrow">Collection</p><h2>Dresses</h2><span class="link">Explore →</span></div>
+      </a>
+    </section>
+
+    <section id="shop" class="shop">
+      <div class="section-head">
+        <p class="eyebrow">The boutique</p>
+        <h2>New arrivals</h2>
+      </div>
+      <div class="filters" role="tablist">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="bags">Handbags</button>
+        <button class="chip" data-filter="dresses">Dresses</button>
+        <select class="sort" data-sort aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+        </select>
+      </div>
+      <div class="grid" data-grid></div>
+    </section>
+
+    <section id="collection" class="edit">
+      <div class="edit-art" aria-hidden="true">
+        <div data-art="dress:mini:#C9A24B"></div>
+        <div data-art="bag:crossbody:#7A1E48"></div>
+      </div>
+      <div class="edit-text">
+        <p class="eyebrow light">The Royal Edit</p>
+        <h2>Gold hour, every hour.</h2>
+        <p>Our signature pairing: a golden mini dress with the plum Majesty crossbody. Made for birthdays, weddings and every night you deserve a crown.</p>
+        <button class="btn gold" data-add-set>Add the look · RWF 239</button>
+      </div>
+    </section>
+
+    <section id="story" class="story">
+      <div class="monogram" aria-hidden="true">QA</div>
+      <div>
+        <p class="eyebrow">Our story</p>
+        <h2>Every woman is a queen.<br><em>Some just need the right bag.</em></h2>
+        <p>Queen Assoumy began with one belief: style should make you feel powerful, not pressured. Assoumy picks every handbag and dress herself, for quality you can feel and prices that respect you.</p>
+        <p class="signature">— Assoumy</p>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <figure><blockquote>“The Sovereign tote is my everyday now. People stop me to ask where it's from.”</blockquote><figcaption>Mariam K. ★★★★★</figcaption></figure>
+      <figure><blockquote>“Wore the Empress gown to my sister's wedding. I felt like the queen of the room.”</blockquote><figcaption>Grace A. ★★★★★</figcaption></figure>
+      <figure><blockquote>“Beautiful wrapping, fast delivery, and the quality is better than the photos.”</blockquote><figcaption>Nadia T. ★★★★★</figcaption></figure>
+    </section>
+
+    <section class="newsletter">
+      <h2>Join the court</h2>
+      <p>First look at new arrivals and 10% off your first order.</p>
+      <form data-newsletter>
+        <input type="email" required placeholder="Your email" aria-label="Email address">
+        <button class="btn gold">Join</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="logo-mark footer-logo" data-logo></span>
+    <div class="footer-cols">
+      <div><h4>Shop</h4><a href="#shop" data-jump="bags">Handbags</a><a href="#shop" data-jump="dresses">Dresses</a><a href="#collection">The Royal Edit</a></div>
+      <div><h4>Help</h4><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Contact</a></div>
+      <div><h4>Follow</h4><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">WhatsApp</a></div>
+    </div>
+    <p class="fine">© <span data-year></span> Queen Assoumy. All rights reserved.</p>
+  </footer>
+
+  <aside class="drawer" data-drawer aria-hidden="true">
+    <div class="drawer-head"><h3>Your bag</h3><button class="icon-btn" aria-label="Close bag" data-close-cart>✕</button></div>
+    <div class="drawer-items" data-items></div>
+    <div class="drawer-foot">
+      <div class="total"><span>Subtotal</span><strong data-total>RWF 0</strong></div>
+      <button class="btn gold wide" data-checkout>Checkout</button>
+    </div>
+  </aside>
+  <div class="scrim" data-scrim></div>
+  <div class="toast" data-toast role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
